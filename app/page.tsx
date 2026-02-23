@@ -7,7 +7,7 @@ export default async function Home() {
 
   return (
     <>
-    <Profile todoData={todoData} />
+    <Profile todoData={todoData} id={''} title={''} completed={false} />
     </>
   )
 }
